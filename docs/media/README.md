@@ -1,6 +1,6 @@
 # Mosslume GitHub 展示图
 
-README 使用一张宣传封面与六张真实开发截图。本目录共七张 WebP，均由已存在的展示素材原样复制，没有在这次排版中生成、裁切、改色或补绘游戏画面。
+README 使用概念封面与不同阶段的真实开发截图。本目录原有七张 WebP 保留，另新增三张 0.6.2 本地界面实机图。新增图片仅无损转换为 RGB WebP，尺寸和解码后像素逐项一致，没有裁切、调色或补绘场景。
 
 | 展示文件 | 类型 / 版本 | 原始来源 | 说明 |
 | --- | --- | --- | --- |
@@ -11,7 +11,12 @@ README 使用一张宣传封面与六张真实开发截图。本目录共七张 
 | `mushroom-forest.webp` | 实机 / 0.4.0-r4 | `mosslume/validation/biomes-r4/biome-mushroom.png` | 较早开发版本的蘑菇林与建筑。 |
 | `snowfield.webp` | 实机 / 0.4.0-r4 | `mosslume/validation/biomes-r4/biome-snowfield.png` | 较早开发版本的雪地与动物。 |
 | `moonreaper-boss.webp` | 原生攻击验证 / 0.5.2 | `build/refactor-evidence/combat-r8-direct-boss-c/initial/mlmoonreaper-second-4.png` | 测试对象为动物，不是玩家实战或平衡性证明。已保存原图副本见下方清单。 |
+| `mosslume-title-0.6.2.webp` | 首页实机 / 本地 0.6.2 | `mosslume/validation/ui-0.6.2/01-title.png` | 厚木牌首页及真实菜单文案。 |
+| `mosslume-inventory-0.6.2.webp` | 背包实机 / 本地 0.6.2 | `mosslume/validation/ui-0.6.2/03-inventory.png` | 原生装备、背包、制作和快捷栏的新皮肤。 |
+| `mosslume-conversation-0.6.2.webp` | 对话界面实机 / 本地 0.6.2 | `mosslume/validation/ui-0.6.2/06-conversation.png` | 气泡与输入框来自实际运行，文字为离线展示对白，无在线模型质量结论。 |
 
 原始 PNG 展示副本、压缩口径、原图 SHA-256 与具体版本见 [实机来源清单](../../mosslume/branding/website-promo-v1/in-game/screenshots.json)。封面的生成记录见 [封面说明](../../mosslume/branding/website-cards/mosslume-cover-day-v1.json)。本目录的对应关系、大小与复制校验值另见 [manifest.json](manifest.json)。
 
-这些图片用于介绍当前私人开发项目，不赋予其中第三方游戏素材或用户提供角色的额外使用权。源图与实机截图的性质已经分开标注。
+新增图片的原始哈希、输出哈希、尺寸和转换口径见 [0.6.2 图片清单](ui-0.6.2-manifest.json)。公开分支和历史下载尚未全部同步至本地 0.6.2，见 [版本与来源说明](../DEVELOPMENT.md)。
+
+这些图片用于 Mosslume 项目展示，不赋予其中第三方素材或用户提供角色的额外使用权。概念图与实机截图分别标注。

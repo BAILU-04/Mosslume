@@ -1,0 +1,44 @@
+[
+  {
+    "file": "docs/media/mosslume-title-0.6.2.webp",
+    "source": "mosslume/validation/ui-0.6.2/01-title.png",
+    "sourceSha256": "7e10bc0a08c97ba9ff5c97b3ef96379903309794955b7ebb5cb5c31446f8fe00",
+    "outputSha256": "74821b933dda60c973eb4c4bf1fa999f89c9a421ecbd8dc5a0694ed185ada1dd",
+    "dimensions": [
+      2400,
+      1800
+    ],
+    "type": "actual-native-game-framebuffer",
+    "version": "0.6.2-local-development",
+    "transform": "Lossless RGB WebP, unchanged dimensions and decoded pixels",
+    "bytes": 3457244
+  },
+  {
+    "file": "docs/media/mosslume-inventory-0.6.2.webp",
+    "source": "mosslume/validation/ui-0.6.2/03-inventory.png",
+    "sourceSha256": "c65f9290713252acde4d9de16de8a33da657ce54199e6365a32caeb6a40bd75a",
+    "outputSha256": "d434342ac05b7dc2f6ca1915b7b45e9d550620436023cdb83c244c04ac66ea40",
+    "dimensions": [
+      2400,
+      1800
+    ],
+    "type": "actual-native-game-framebuffer",
+    "version": "0.6.2-local-development",
+    "transform": "Lossless RGB WebP, unchanged dimensions and decoded pixels",
+    "bytes": 682270
+  },
+  {
+    "file": "docs/media/mosslume-conversation-0.6.2.webp",
+    "source": "mosslume/validation/ui-0.6.2/06-conversation.png",
+    "sourceSha256": "074228a33af7983e48f90e0d4c4c58f80dd9fe75e9bc31588e03f17ba8f40c5a",
+    "outputSha256": "36ac02fdd0e17e751b3d0d309744a817e0ea1a800a152625cd16f925b1653192",
+    "dimensions": [
+      2400,
+      1800
+    ],
+    "type": "actual-native-game-framebuffer",
+    "version": "0.6.2-local-development",
+    "transform": "Lossless RGB WebP, unchanged dimensions and decoded pixels",
+    "bytes": 688516
+  }
+]

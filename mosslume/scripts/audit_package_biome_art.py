@@ -24,7 +24,7 @@ def audit(batches, assets, preview):
     for asset in assets:
         path = ROOT / asset['file']
         prompt = ROOT / asset['promptFile']
-        original = Path(asset.get('sourceFile', ''))
+        original = Path(asset.get('sourceFile', '')).expanduser()
         original_exists = original.is_file()
         checks.append({'id': asset['id'], 'file': asset['file'], 'sha256': asset['sha256'],
                        'copyMatchesGeneratedSource': sha256(original) == asset['sha256'] if original_exists else None,

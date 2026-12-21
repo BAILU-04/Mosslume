@@ -4,7 +4,7 @@ from pathlib import Path
 import json,subprocess,sys
 
 ROOT=Path(__file__).resolve().parents[1]
-JDK=Path.home().joinpath('Documents/Codex/tools/jdk-21.0.12.1+1/Contents/Home/bin')
+JDK=Path.home() / 'Documents/Codex/tools/jdk-21.0.12.1+1/Contents/Home/bin'
 
 def main():
     subprocess.run([sys.executable,str(ROOT/'scripts/build_mod.py')],check=True)

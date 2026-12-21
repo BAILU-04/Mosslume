@@ -2,7 +2,7 @@ from pathlib import Path
 import subprocess,zipfile,json,hashlib,shutil
 from fetch_agentscope_dependencies import dependencies
 root=Path(__file__).resolve().parents[1]
-jdk=Path.home().joinpath('Documents/Codex/tools/jdk-21.0.12.1+1/Contents/Home/bin')
+jdk=Path.home() / 'Documents/Codex/tools/jdk-21.0.12.1+1/Contents/Home/bin'
 r=root/'runtime/Necesse.app/Contents/Resources'
 classes=root/'mod/build/classes'
 if classes.exists():shutil.rmtree(classes)

@@ -12,7 +12,7 @@ from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[2]
 ART=ROOT/'mosslume/art/characters-r6'
-GENERATED=Path.home().joinpath('.codex/generated_images/01a1336f-4018-7dc3-a548-a66dff7389cc')
+GENERATED=Path.home() / '.codex/generated_images/01a1336f-4018-7dc3-a548-a66dff7389cc'
 SOURCES={
  'player':'exec-f283e3e4-c89f-4c98-ac39-c2bb2ddc31f0.png',
  'farmer':'exec-5dbe80b2-0ee3-4098-81b8-97e2c1560533.png',

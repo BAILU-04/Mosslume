@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,hashlib,shutil,struct,zipfile
 root=Path(__file__).resolve().parents[1]
-app=Path.home().joinpath('Library/Application Support/Steam/steamapps/common/Necesse/Necesse.app')
+app=Path.home() / 'Library/Application Support/Steam/steamapps/common/Necesse/Necesse.app'
 dest=root/'runtime/Necesse.app'
 if not dest.exists():
  dest.parent.mkdir(parents=True,exist_ok=True)

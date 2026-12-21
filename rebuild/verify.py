@@ -3,7 +3,7 @@
 from pathlib import Path
 import hashlib,json,re,subprocess,sys,zipfile
 root=Path(__file__).resolve().parents[1];work=root/'rebuild';resources=root/'runtime/Necesse.app/Contents/Resources'
-jdk=Path.home().joinpath('Documents/Codex/tools/jdk-21.0.12.1+1/Contents/Home/bin')
+jdk=Path.home() / 'Documents/Codex/tools/jdk-21.0.12.1+1/Contents/Home/bin'
 def sha(data):return hashlib.sha256(data).hexdigest()
 subprocess.run([sys.executable,str(work/'compare_api.py')],check=True)
 asm=resources/'lib/byte-buddy-1.12.8.jar';helper=work/'helpers'

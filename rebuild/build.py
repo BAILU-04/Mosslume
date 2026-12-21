@@ -8,7 +8,7 @@ if out.exists():shutil.rmtree(out)
 out.mkdir(exist_ok=True)
 resources=root/'runtime/Necesse.app/Contents/Resources'
 if not (resources/'lib').is_dir():raise SystemExit('Missing private runtime dependency directory: '+str(resources/'lib'))
-javac=str(Path.home().joinpath('Documents/Codex/tools/jdk-21.0.12.1+1/Contents/Home/bin/javac'))
+javac=str(Path.home() / 'Documents/Codex/tools/jdk-21.0.12.1+1/Contents/Home/bin/javac')
 source_files=sorted(source.rglob('*.java'))
 argfile=work/'sources.args';argfile.write_text('\n'.join('"'+str(p)+'"' for p in source_files))
 classpath=':'.join(str(p) for p in sorted((resources/'lib').glob('*.jar')))

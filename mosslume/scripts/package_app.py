@@ -15,7 +15,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT.parent / 'necesse-island'
 ICON_DIR = ROOT / 'branding/app-icon'
-SOURCE_ICON = Path.home().joinpath('Downloads/dbb8c4169775beba6f44880b2bd11311.jpg')
+SOURCE_ICON = Path.home() / 'Downloads/dbb8c4169775beba6f44880b2bd11311.jpg'
 
 
 def run(*args: str | Path) -> None:

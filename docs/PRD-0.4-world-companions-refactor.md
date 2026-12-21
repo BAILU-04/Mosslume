@@ -70,7 +70,7 @@
 | 当前没有接入大模型 NPC | 模型组件、记忆层、受约束行动、失败反馈、断网降级和费用控制 |
 | 美术源图多于实际绑定和完整动画 | 按可玩动作补齐人物、动物、怪物和物件状态，逐项验收 |
 
-基线已保存到 [私有 Release](https://github.com/BAILU-04/Mosslume/releases/tag/v0.3.0-visual-baseline.1)，提交为 `0a6a13668a71eb4e4472aed4d4ee659ab6506966`。现有六秒无截图测量平均约 55.6 fps，不能作为稳定 60 fps 或完整玩法通过的证明 [E02]。
+基线已保存到 [私有 Release](https://github.com/BAILU-04/Mosslume/releases/tag/v0.3.0-visual-baseline.1)，提交为 `273872f9b3cb48a089119b34e8550808dae019fb`。现有六秒无截图测量平均约 55.6 fps，不能作为稳定 60 fps 或完整玩法通过的证明 [E02]。
 
 ## 4 需求与验收索引
 

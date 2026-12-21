@@ -1,7 +1,7 @@
 # Mosslume 功能补齐与性能优化 PRD 0.5
 
 文档日期：2026-10-23  
-实施起点：0.4.0-r2，分支 codex/world-companions-refactor，提交 3c22e95。  
+实施起点：0.4.0-r2，分支 codex/world-companions-refactor，提交 9a43d7a。  
 文档性质：下一阶段产品与技术实施方案；0.5 是本文档版本，不表示已经发布游戏 0.5。  
 关联：[原始重构 PRD 0.4](PRD-0.4-world-companions-refactor.md)、[r1 实施与缺口](IMPLEMENTATION-0.4-r1.md)、[r2 DeepSeek 接入](AI-DEEPSEEK-SETUP.md)、[开源研究清单](research/prd-0.5-open-source-2026-10-23.json)。
 

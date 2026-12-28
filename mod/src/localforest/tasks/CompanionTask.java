@@ -24,15 +24,27 @@ public final class CompanionTask {
         this.state=state;this.message=message;completedSteps=steps;changedAt=changed;
     }
     public boolean terminal(){return state==State.SUCCEEDED||state==State.CANCELLED||state==State.FAILED;}
-    public void transition(State next,String why,long now){state=next;message=why;changedAt=now;}
+    public void transition(State next,String why,long now){
+        // A late native callback must not reopen an already settled task.
+        if(terminal())return;
+        state=next;message=why;changedAt=now;
+    }
     public SaveData save(){
         SaveData s=new SaveData("task");s.addSafeString("id",id);s.addSafeString("action",action);
         s.addInt("x",tileX);s.addInt("y",tileY);s.addInt("amount",amount);s.addLong("created",createdAt);
         s.addSafeString("state",state.name());s.addSafeString("message",message);s.addInt("steps",completedSteps);s.addLong("changed",changedAt);return s;
     }
     public static CompanionTask load(LoadData s){
-        State state=State.valueOf(s.getSafeString("state","PAUSED"));
+        String savedState=s.getSafeString("state","PAUSED");
+        State state=null;
+        for(State candidate:State.values()){
+            if(candidate.name().equals(savedState)){state=candidate;break;}
+        }
+        // An unknown state may represent work that already ran. Never replay it.
+        boolean unsupported=state==null;
+        if(unsupported)state=State.FAILED;
         CompanionTask t=new CompanionTask(s.getSafeString("id"),s.getSafeString("action"),s.getInt("x",0),s.getInt("y",0),s.getInt("amount",1),s.getLong("created",0),state,s.getSafeString("message",""),s.getInt("steps",0),s.getLong("changed",0));
+        if(unsupported)t.message="无法识别存档中的任务状态，已停止执行。请核对仓库后重新安排。";
         // Native sequences and reservations are deliberately not replayed after load.
         if(!t.terminal())t.transition(State.PAUSED,"存档已恢复；点击继续以重新校验任务",t.changedAt);
         return t;

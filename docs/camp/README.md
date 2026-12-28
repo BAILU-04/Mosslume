@@ -49,3 +49,9 @@
 3. 结束交谈，交给助手。核对面粉还剩 68 份，已制作 6 份，目标箱为 0。送达后再读档，目标箱仍为 6 份。
 
 网页用 [Robot](https://github.com/matthewp/robot) 1.4.0 管理[工单状态](campWork.mjs)，保留[原许可](LICENSE.robot3)。在仓库根目录运行 `node --test docs/camp/campWork.test.mjs` 可验证搬运、交谈和重复交付保护。网页只在内存中重放一张订单，浏览器刷新即重置。游戏版本及依赖见[开发说明](../DEVELOPMENT.md)。
+
+## 公开快照的伙伴任务存档
+
+[伙伴任务](../../mod/src/localforest/tasks/CompanionTask.java)在已完成、已取消或已失败后会忽略迟到的状态变更。加载旧档时，未完成的任务先暂停。遇到无法识别的状态时停止执行，保留任务编号与进度，提示玩家先核对仓库。
+
+使用本机游戏运行库运行了[独立存档检查](../../mod/tests/localforest/tasks/CompanionTaskSaveTest.java)，覆盖任务编号、中文反馈、完成后重复回调和未知状态。这个检查只验证公开快照中的任务读写，和上面的 0.6.1 实机演示分开记录。

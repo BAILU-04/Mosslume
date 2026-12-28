@@ -1,28 +1,70 @@
-<div align="center">
+<h1 align="center">
+  <img src="docs/readme/campMark.svg" width="51" align="absmiddle" alt=""> Mosslume
+</h1>
 
-# Mosslume
+<p align="center">AI 伙伴生存建造游戏。探索海岛、搭建营地，和伙伴一起制作补给。</p>
 
-**在荒野安顿下来，和伙伴一起生活。**
+<p align="center">
+  <a href="https://bailu-04.github.io/#case-mosslume"><img src="docs/readme/tryCase.svg" alt="安排伙伴做面包，打开作品集交互演示" width="134"></a>&nbsp;
+  <a href="#看看这个世界"><img src="docs/readme/openProject.svg" alt="实机画面" width="110"></a>
+</p>
 
-A pixel-art survival game with AI companions.
+<p align="center"><a href="#营地分工">营地分工</a> · <a href="#看看这个世界">实机画面</a> · <a href="docs/camp/README.md">验证记录</a> · <a href="docs/DEVELOPMENT.md">运行与来源</a></p>
 
-**开发中** · macOS · 单人冒险 · AI 伙伴 · 营地建造
+## 伙伴送来了面包，怎么知道是新做的？
 
-[看看这个世界](#看看这个世界) · [与伙伴一起生活](#与伙伴一起生活) · [近期开发](#近期开发) · [开发与来源](docs/DEVELOPMENT.md)
+<a href="https://bailu-04.github.io/#case-mosslume"><img align="right" width="36%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/demos/mosslume.gif" alt="营地事务网页演示。安排伙伴制作面包，交谈后继续工作，交接给助手，最后读档核对库存。"></a>
 
-<img src="docs/media/mosslume-cover.webp" alt="Mosslume 概念插画：海岸木屋、营火、田园和伙伴" width="100%">
+<sub><strong>柴佳丽</strong>　/　产品负责人</sub>
 
-<sub>封面为世界概念插画；下方为真实开发画面。</sub>
+**玩家的顾虑**　箱子里留着明天出门的 7 份面包。今晚请伙伴再做 6 份，如果伙伴直接拿了现货，晚餐照样有着落，明天的干粮却只剩 1 份。
 
-</div>
+**我的取舍**　我负责首版规划、交互反馈与验收。我把「搬运到箱子」和「制作并交付」分开，让玩家明确要用现货还是做一批新的。伙伴可以提出工作申请，游戏核对配方、材料和权限，再分别记录制作量与送达量。
 
-Mosslume 是一款围绕 **探索、采集、制作与伙伴生活** 展开的像素生存建造游戏。带上一把工具，从海岸营地出发，寻找荒野里的资源与遗迹。夜幕降临时，回到亮着窗灯的小屋，和伙伴一起准备晚餐。
+**实机验证**　来源箱的面粉从 80 份减到 68 份。主工<strong>新做了 6 份面包，助手送达 6 份</strong>。玩家中途找伙伴交谈，谈完后伙伴接着完成了原任务。
 
-你可以直接和角色打字交谈，让共同的经历成为之后交流的一部分。已经加入营地的伙伴能够跟随、守卫和参与工作，也能与你商量一次制作、一批补给或一间新屋。
+**[安排伙伴做面包 →](https://bailu-04.github.io/#case-mosslume)**
 
-项目仍处于可玩原型阶段，正在持续完善角色行为、场景表现和探索体验。
+<br clear="all">
+
+## 营地分工
+
+<p align="center">
+  <a href="docs/media/camp-world.webp"><img src="docs/media/camp-world.webp" width="100%" alt="营地实机。伙伴在送达 20 份面粉后向玩家报告。"></a><br>
+  <sub>第一单搬走 20 份面粉，来源箱还剩 80 份。第二单用这些面粉做面包。</sub>
+</p>
+
+### 同样送到 6 份，怎样判断任务做对了？
+
+| 玩家指令 | 来源箱变化 | 工作记录 | 玩家看到的结果 |
+| --- | --- | --- | --- |
+| 搬运到箱子 | 原有面包从 7 份变成 1 份 | 搬运 6 份 | 目标箱有 6 份，没用面粉 |
+| 制作并交付 | 消耗 12 份面粉 | 制作 6 份，再配送 6 份 | 目标箱有 6 份，原有面包留作补给 |
+
+**怎么验证**　先按默认选项搬一次，再点「改试制作」回到相同的起点。安排制作后，试着在交接前找伙伴交谈。结束交谈，交给助手，送达后再点「读档核对」。
+
+<sub>动图录自作品集的网页练习。制作数据来自本地 0.6.1 实机验证，搬运面包是网页对照。练习不调用在线模型，也不读写玩家存档。[查看验证记录与限制](docs/camp/README.md)</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/media/camp-panel.webp"><img src="docs/media/camp-panel.webp" width="100%" alt="营地事务面板，选择负责人、助手、来源箱、目标箱和工作台。"></a>
+      <strong>派工前明确分工</strong><br>
+      <sub>0.6.2 营地事务。先选指令，再指定伙伴和设施。</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/media/camp-receipt.webp"><img src="docs/media/camp-receipt.webp" width="100%" alt="第一单面粉已交付 20 份，右栏显示实际入库数量。"></a>
+      <strong>入库后再报完成</strong><br>
+      <sub>0.6.1 搬运记录。右栏可核对目标仓库实际收到的数量。</sub>
+    </td>
+  </tr>
+</table>
 
 ## 看看这个世界
+
+单人玩家从海岸营地出发，采集木石、制作工具、探索荒野。回到营地后，可以和伙伴交谈、分工备餐，一起搭建木屋。
+
+<sub>macOS 本地原型，复用 Necesse 的库存、工作、寻路等系统。公开代码以 0.5.2 阶段快照为主。[开发与来源说明](docs/DEVELOPMENT.md) · [概念插画](docs/media/mosslume-cover.webp)</sub>
 
 ### 新的像素木作界面
 

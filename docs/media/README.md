@@ -1,9 +1,12 @@
 # Mosslume GitHub 展示图
 
-README 使用概念封面与不同阶段的真实开发截图。本目录原有七张 WebP 保留，另新增三张 0.6.2 本地界面实机图。新增图片仅无损转换为 RGB WebP，尺寸和解码后像素逐项一致，没有裁切、调色或补绘场景。
+本页区分概念插画、实机画面和网页练习。三个 camp 文件由本地实机截图等比缩小为宽 1600 像素的 WebP，没有补绘。原有三张 0.6.2 界面截图采用无损转换。
 
 | 展示文件 | 类型 / 版本 | 原始来源 | 说明 |
 | --- | --- | --- | --- |
+| `camp-world.webp` | 实机 0.6.1 | `camp-food-05/initial/camp-work-world.png` | 面粉送达反馈。 |
+| `camp-receipt.webp` | 实机 0.6.1 | `camp-food-05/initial/camp-work-completed.png` | 面粉搬运回执。 |
+| `camp-panel.webp` | 实机 0.6.2 | `pixel-ui-04/initial/ui-world-camp.png` | 木作营地事务面板。 |
 | `mosslume-cover.webp` | AI 宣传插画 | `mosslume/branding/website-cards/mosslume-cover-day-v1.webp` | 非实机；原图与提示词在同目录的 `.png`、`.json`。 |
 | `camp-day.webp` | 实机 / 0.5.1 | `mosslume/validation/life-actions-r7/day.png` | 白天海岸营地，保留原始 HUD。 |
 | `camp-night.webp` | 实机 / 0.5.1 | `mosslume/validation/life-actions-r7/night.png` | 夜间火光、窗灯与海岸。 |

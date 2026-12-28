@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="40" viewBox="0 0 110 40" role="img" aria-labelledby="title">
+  <title id="title">实机画面</title>
+  <g font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+    <rect x="0.5" y="0.5" width="109" height="39" rx="9" fill="#f4f7f0" stroke="#cedaca"/>
+    <g transform="translate(15 11) scale(0.75)"><path d="M7 4.5 19 12 7 19.5Z" stroke="#295641" fill="#295641" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+    <text x="40" y="25" font-size="14" fill="#295641" font-weight="630" text-anchor="start" letter-spacing="0">实机画面</text>
+  </g>
+</svg>

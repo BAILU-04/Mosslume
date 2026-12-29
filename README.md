@@ -13,7 +13,7 @@
 
 ## 说好一起建个家，伙伴会动手吗？
 
-<a href="https://bailu-04.github.io/#case-mosslume"><img align="right" width="36%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/34043a4005b818dade879256e0af0bec4dad4923/assets/demos/mosslume.gif" alt="海岛网页试玩。玩家挥斧砍树、用镐采石，木匠搬来建材逐步搭起木屋。天黑后，玩家推门进屋。"></a>
+<a href="https://bailu-04.github.io/#case-mosslume"><img align="right" width="36%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/432d82bb469d8914abb17b660da228564b15130c/assets/demos/mosslume.gif" alt="海岛网页试玩。玩家挥斧砍树、用镐采石，木匠搬来建材逐步搭起木屋。天黑后，玩家推门进屋。"></a>
 
 <sub><strong>柴佳丽</strong>　/　产品负责人</sub>
 

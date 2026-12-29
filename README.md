@@ -9,7 +9,7 @@
   <a href="#看看这个世界"><img src="docs/readme/openProject.svg" alt="实机画面" width="110"></a>
 </p>
 
-<p align="center"><a href="#共同建房">共同建房</a> · <a href="#看看这个世界">实机画面</a> · <a href="docs/cottage/README.md">验证记录</a> · <a href="docs/DEVELOPMENT.md">运行与来源</a></p>
+<p align="center"><strong><a href="https://github.com/BAILU-04/Mosslume/releases/download/v0.5.3/Mosslume-0.5.3-macOS-arm64.dmg" title="Mosslume Play 0.5.3 · Apple 芯片 · macOS 13+ · 未公证">下载 Mac 试玩 ↓</a></strong> · <a href="#共同建房">共同建房</a> · <a href="#看看这个世界">实机画面</a> · <a href="docs/cottage/README.md">验证记录</a> · <a href="docs/DEVELOPMENT.md">运行与来源</a></p>
 
 ## 说好一起建个家，伙伴会动手吗？
 
@@ -26,6 +26,10 @@
 **[和伙伴一起建房 →](https://bailu-04.github.io/#case-mosslume)**
 
 <br clear="all">
+
+**[下载 Mac 试玩 0.5.3（DMG）](https://github.com/BAILU-04/Mosslume/releases/download/v0.5.3/Mosslume-0.5.3-macOS-arm64.dmg)**　Apple 芯片 · macOS 13+ · [安装说明和 SHA-256 校验](https://github.com/BAILU-04/Mosslume/releases/tag/v0.5.3)
+
+打开镜像，将 Mosslume Play 拖入「应用程序」。这是本地签名、未经 Apple 公证的预览版。打开 Mosslume Play 可直接离线试玩「第一间木屋」。另附重编译的伙伴模组，需已有的 Mosslume 0.5.2 Apple 芯片版运行库和 Steam 游戏授权。模组使用单独存档，本包不含 Necesse 本体。
 
 ## 共同建房
 
@@ -92,7 +96,7 @@
 
 单人玩家从海岸营地出发，采集木石、制作工具、探索荒野。回到营地后，可以和伙伴交谈、分工备餐，一起搭建木屋。
 
-<sub>macOS 本地原型，复用 Necesse 的库存、工作、寻路等系统。公开代码以 0.5.2 阶段快照为主。[开发与来源说明](docs/DEVELOPMENT.md) · [概念插画](docs/media/mosslume-cover.webp)</sub>
+<sub>macOS 本地原型，复用 Necesse 的库存、工作、寻路等系统。0.5.3 模组基于公开的 0.5.2 快照更新。[开发与来源说明](docs/DEVELOPMENT.md) · [概念插画](docs/media/mosslume-cover.webp)</sub>
 
 ### 新的像素木作界面
 
@@ -166,7 +170,7 @@
 
 远征、异地分营、完整自主经营和婚育仍是后续方向，暂不作为已完成玩法展示。
 
-本页包含 0.6.2 本地开发进展。**公开源码快照与历史下载尚未全部同步到该版本**，具体版本和运行条件见 [开发与来源说明](docs/DEVELOPMENT.md)。
+本页包含 0.6.2 本地开发进展。**0.5.3 下载为离线木屋试玩与公开分支的模组更新，不含本地 0.6.2 的全部功能**，具体版本和运行条件见 [开发与来源说明](docs/DEVELOPMENT.md)。
 
 ---
 

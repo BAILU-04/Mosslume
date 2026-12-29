@@ -4,6 +4,8 @@
 
 ## 版本与运行范围
 
+[Mosslume Play 0.5.3](https://github.com/BAILU-04/Mosslume/releases/tag/v0.5.3) 是公开 0.5.2 分支的更新。离线木屋试玩使用独立存档，无需外部运行库。选择「加载游戏模组」时，请指定已安装且可信的 Mosslume 0.5.2 Apple 芯片版，仍需 Steam 和游戏授权。模组存档位于当前用户的 `Library/Application Support/Mosslume-Play-053`，不迁移旧存档。
+
 本地可运行原型已迭代至 0.6.2，包含营地合作、首间木屋施工及像素木作 UI。本轮公开更新以品牌、介绍和实机图片为主，公开分支的游戏代码仍以此前 0.5.2 阶段快照为主，不代表本地全部后续功能已上传。
 
 历史 [0.5.2 开发备份](https://github.com/BAILU-04/Mosslume/releases/tag/v0.5.2-dev.1) 和 [0.3.0 画面基线](https://github.com/BAILU-04/Mosslume/releases/tag/v0.3.0-visual-baseline.1) 均为历史开发构建，不能当作 0.6.2 最新独立发行。仓库当前没有承诺克隆即用或发布无需原游戏资源的独立安装包。

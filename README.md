@@ -13,7 +13,7 @@
 
 ## 说好一起建个家，伙伴会动手吗？
 
-<a href="https://bailu-04.github.io/#case-mosslume"><img align="right" width="36%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/432d82bb469d8914abb17b660da228564b15130c/assets/demos/mosslume.gif" alt="海岛网页试玩。玩家挥斧砍树、用镐采石，木匠搬来建材逐步搭起木屋。天黑后，玩家推门进屋。"></a>
+<a href="https://bailu-04.github.io/#case-mosslume"><img align="right" width="36%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/dba172decfb794a51b8f35b17a747550238a8a55/assets/demos/mosslume.gif" alt="Mosslume 网页试玩 · 砍树、采石、请木匠开工，在第 26 步暂停并读档，盖好木屋后进屋。"></a>
 
 <sub><strong>柴佳丽</strong>　/　产品负责人</sub>
 
@@ -31,7 +31,7 @@
 
 | 清出空地 | 交给木匠 | 推门进屋 |
 | --- | --- | --- |
-| 点树和岩石，角色走过去挥斧、换镐。 | 点右侧木箱。等木匠铺好几块地板，试试暂停再继续。 | 装好门，等窗灯亮起来。点木门进屋，看看木床放在哪儿。 |
+| 点树和岩石，角色走过去挥斧、换镐。 | 点右侧木箱。木匠铺好几块地板后暂停，刷新页面，再点「继续上次」。 | 装好门，等窗灯亮起来。点木门进屋，看看木床放在哪儿。 |
 
 <table>
   <tr>
@@ -48,7 +48,7 @@
   </tr>
 </table>
 
-动图录自[网页试玩](https://bailu-04.github.io/#case-mosslume)。演示使用项目角色和场景素材，预置建材、简化进屋操作，并加快了施工。选择「自己玩」从头操作，也可以直接点场景接手。[施工计划与验证记录](docs/cottage/README.md)
+动图录自[网页试玩](https://bailu-04.github.io/#case-mosslume)。演示使用项目角色和场景素材，预置建材、简化进屋操作，并加快了施工。点「自己玩」或直接接手。手动进度保存在当前浏览器。动图里，施工在第 26 步暂停，读档后从同一处继续。[施工计划与验证记录](docs/cottage/README.md)
 
 <details>
 <summary><strong>另一个玩法 · 让伙伴准备晚餐</strong></summary>

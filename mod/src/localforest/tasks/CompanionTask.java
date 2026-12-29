@@ -11,6 +11,8 @@ public final class CompanionTask {
     public final String action;
     public final int tileX, tileY, amount;
     public final long createdAt;
+    // Retry time belongs to the latest attempt, not to the age of the saved order.
+    public final long attemptStartedAt;
     public State state;
     public String message;
     public int completedSteps;
@@ -21,7 +23,20 @@ public final class CompanionTask {
     }
     private CompanionTask(String id,String action,int x,int y,int amount,long created,State state,String message,int steps,long changed) {
         this.id=id;this.action=action;tileX=x;tileY=y;this.amount=amount;createdAt=created;
-        this.state=state;this.message=message;completedSteps=steps;changedAt=changed;
+        attemptStartedAt=changed;this.state=state;this.message=message;completedSteps=steps;changedAt=changed;
+    }
+    public boolean canResume(){
+        if(state!=State.PAUSED && state!=State.BLOCKED)return false;
+        if(action==null || id==null || id.isBlank() || amount!=1 || completedSteps<0)return false;
+        return switch(action){
+            case "FOLLOW","GUARD","HOME","WORK","HARVEST","FORESTRY","HAUL" -> true;
+            default -> false;
+        };
+    }
+    public CompanionTask resumed(long now){
+        if(!canResume())throw new IllegalStateException("Task cannot be resumed");
+        // A new object detaches callbacks from the previous native job. The order stays the same.
+        return new CompanionTask(id,action,tileX,tileY,amount,createdAt,State.QUEUED,"正在重新检查任务",completedSteps,now);
     }
     public boolean terminal(){return state==State.SUCCEEDED||state==State.CANCELLED||state==State.FAILED;}
     public void transition(State next,String why,long now){

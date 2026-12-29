@@ -1,0 +1,8 @@
+{
+  "name": "mosslume-cottage-progress",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test checkpoint.test.mjs" },
+  "dependencies": { "idb-keyval": "6.3.0" },
+  "devDependencies": { "fake-indexeddb": "6.2.9" }
+}

@@ -271,6 +271,8 @@ public final class CompanionWorldData extends WorldData {
         if(c.revision()>=0&&c.revision()!=p.revision)return;
         if(!ACTIONS.contains(c.action()))return;
         ServerClient client=getServer().getClient(c.slot());if(client==null||!client.hasSpawned())return;
+        boolean resuming=c.action().equals("RESUME");
+        if(resuming&&(p.task==null||!p.task.canResume()))return;
         HumanMob mob=p.mob;
         social.interrupt(p.id,now);
         activities.interrupt(p.id);
@@ -305,8 +307,7 @@ public final class CompanionWorldData extends WorldData {
         if(!mob.isDowned()&&!mob.canBeCommanded(client,false)){blocked(p,c,commandBlockReason(mob,false),now);return;}
         if(mob.isDowned()){blocked(p,c,"伙伴重伤，先进行救治",now);return;}
         String action=c.action();int x=c.x(),y=c.y();
-        if(action.equals("RESUME")){
-            if(p.task==null||p.task.terminal())return;
+        if(resuming){
             action=p.task.action;x=p.task.tileX;y=p.task.tileY;
         }
         if(c.amount()!=1){blocked(p,c,"当前离线工作按一批执行，请使用数量 1",now);return;}
@@ -333,9 +334,11 @@ public final class CompanionWorldData extends WorldData {
             }
         }
         p.revision++;
-        if(p.task!=null&&!p.task.terminal())p.task.transition(CompanionTask.State.CANCELLED,"被新指令替代",now);
+        CompanionTask task=resuming?p.task.resumed(now):new CompanionTask(action,x,y,1,now);
+        if(!resuming&&p.task!=null&&!p.task.terminal())p.task.transition(CompanionTask.State.CANCELLED,"被新指令替代",now);
+        p.task=task;
+        p.nextWorkAttempt=0;
         NativeWorkAdapter.cancel(mob);NativeWorkAdapter.clearCommands(mob,client);
-        CompanionTask task=new CompanionTask(action,x,y,1,now);p.task=task;
         persistentViews.add(p);
         switch(action){
             case "FOLLOW" -> {mob.commandFollow(client,client.playerMob);task.transition(CompanionTask.State.RUNNING,"正在跟随你；可随时取消",now);}
@@ -344,19 +347,19 @@ public final class CompanionWorldData extends WorldData {
             case "WORK" -> {task.transition(CompanionTask.State.RUNNING,"按原生日程工作、进食和休息",now);}
             default -> startWork(p,task,mob,now);
         }
-        remember(p,"task_accepted",p.name+"收到指令："+actionLabel(action),task.id,now);
+        remember(p,resuming?"task_resumed":"task_accepted",p.name+(resuming?"继续任务":"收到指令")+actionLabel(action),task.id,now);
         System.out.println("MOSSLUME_COMPANION_TASK action="+action+" state="+task.state+" mob="+p.mobId);
     }
     private void startWork(Companion p,CompanionTask task,HumanMob mob,long now){
         NativeWorkAdapter.BeginResult attempt=NativeWorkAdapter.begin(mob,task.action,(success,message)->{
             if(p.task!=task||task.state!=CompanionTask.State.RUNNING)return;
-            task.completedSteps=success?1:0;
+            if(success)task.completedSteps=Math.max(1,task.completedSteps);
             task.transition(success?CompanionTask.State.SUCCEEDED:CompanionTask.State.BLOCKED,message,worldEntity.getWorldTime());
             remember(p,success?"task_completed":"task_blocked",p.name+"："+message,task.id,worldEntity.getWorldTime());
         });
         if(attempt.started()){
             task.transition(CompanionTask.State.RUNNING,attempt.message(),now);
-        }else if(attempt.retryable()&&now-task.createdAt<20000){
+        }else if(attempt.retryable()&&now-task.attemptStartedAt<20000){
             task.transition(CompanionTask.State.QUEUED,attempt.message(),now);p.nextWorkAttempt=now+1000;
             // Hold at the current location using a native local order. Otherwise the
             // autonomous daily AI can take the crop before the queued intent retries.

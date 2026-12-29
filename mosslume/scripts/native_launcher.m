@@ -137,7 +137,10 @@ int main(int argc, char **argv) {
         NSDictionary *bundleInfo = [NSDictionary dictionaryWithContentsOfFile:infoPath];
         NSString *profileName = bundleInfo[@"MosslumeProfileName"] ?: @"Mosslume";
         NSString *version = bundleInfo[@"CFBundleShortVersionString"] ?: @"0.3.0";
-        snprintf(game, sizeof game, "%s/Resources/Game", resolved);
+        // Play editions keep the user's existing runtime outside the signed app.
+        const char *selected = [bundleInfo[@"MosslumeExternalRuntime"] boolValue] ? getenv("MOSSLUME_SELECTED_GAME") : NULL;
+        if (selected && *selected) snprintf(game, sizeof game, "%s", selected);
+        else snprintf(game, sizeof game, "%s/Resources/Game", resolved);
         snprintf(mods, sizeof mods, "%s/Resources/Mods", resolved);
         snprintf(icon, sizeof icon, "%s/Resources/Mosslume.icns", resolved);
         snprintf(dockIcon, sizeof dockIcon, "-Xdock:icon=%s", icon);

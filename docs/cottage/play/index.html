@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src data: 'self'; style-src 'self' 'unsafe-inline'">
+<title>Mosslume · 第一间木屋</title><link href="style.css" rel="stylesheet">
+<body><main class="hands"><div class="island-game">
+                  <div class="practice-head island-head">
+                    <div class="camp-brand"><strong>Mosslume</strong><small>第一间木屋</small></div>
+                    <button type="button" class="island-reset">重玩</button>
+                    <button type="button" class="island-mode">自己玩</button>
+
+                  </div>
+                  <div class="island-screen" aria-busy="true">
+                    <canvas width="576" height="432" tabindex="0" aria-label="海岛试玩。点击树、岩石、木箱和木门。方向键移动，空格互动。" aria-describedby="island-tip">在海边与伙伴一起建木屋。</canvas>
+                    <div class="island-hud"><span class="island-label">清理地基</span><span class="island-num">0 / 2</span><i class="island-meter" hidden></i></div>
+                    <div class="island-bubble" hidden></div>
+                    <button type="button" class="island-pause">暂停演示</button>
+                  </div>
+                  <div class="island-guide">
+                    <div class="practice-guide">
+                      <div class="step-info"><span class="step-count island-step">1 / 3</span><p class="practice-tip island-tip" id="island-tip">点树或岩石，清出一块空地。</p></div>
+                      <button type="button" class="go island-act">去砍树</button>
+                    </div>
+                    <div class="island-help"><span class="island-key">自动演示中 · 点场景接手</span><button class="resume-game" type="button" hidden>继续上次</button></div>
+                  </div>
+                </div>
+                </main>
+<footer><span>木屋试玩 · 可离线游玩</span><button id="loadGame" hidden>加载游戏模组…</button></footer>
+<script src="storage.js"></script><script src="island.js"></script><script src="start.js"></script></body></html>

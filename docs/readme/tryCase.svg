@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="134" height="40" viewBox="0 0 134 40" role="img" aria-labelledby="title">
-  <title id="title">安排伙伴做面包</title>
+  <title id="title">和伙伴一起建房</title>
   <g font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
     <rect x="0.5" y="0.5" width="133" height="39" rx="9" fill="#295641" stroke="#295641"/>
     <g transform="translate(7 11) scale(0.75)"><path d="M3 10 12 3 21 10V21H3Z M9 21V14H15V21" stroke="#ffffff" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" /></g>
-    <text x="29" y="25" font-size="13.5" fill="#ffffff" font-weight="630" text-anchor="start" letter-spacing="0">安排伙伴做面包</text>
+    <text x="29" y="25" font-size="13.5" fill="#ffffff" font-weight="630" text-anchor="start" letter-spacing="0">和伙伴一起建房</text>
   </g>
 </svg>

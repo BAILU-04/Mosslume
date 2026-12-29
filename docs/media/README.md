@@ -1,9 +1,12 @@
 # Mosslume GitHub 展示图
 
-本页区分概念插画、实机画面和网页练习。三个 camp 文件由本地实机截图等比缩小为宽 1600 像素的 WebP，没有补绘。原有三张 0.6.2 界面截图采用无损转换。
+本页区分概念插画、实机画面和网页练习。三张 house 图片取自本地 QA05，等比缩小到宽 1440 像素。首页动图来自使用项目角色与场景素材的[网页试玩](https://bailu-04.github.io/#case-mosslume)。三个 camp 文件由本地实机截图等比缩小为宽 1600 像素的 WebP，没有补绘。原有三张 0.6.2 界面截图采用无损转换。
 
 | 展示文件 | 类型 / 版本 | 原始来源 | 说明 |
 | --- | --- | --- | --- |
+| `house-plan.webp` | 实机 0.6.0 | `upstream-construction-05/initial/construction-plan.png` | 共同计划。 |
+| `house-site.webp` | 实机 0.6.0 | `upstream-construction-05/initial/construction-world.png` | 施工现场。 |
+| `house-home.webp` | 实机 0.6.0 | `upstream-construction-05/initial/construction-completed-world.png` | 完工现场。 |
 | `camp-world.webp` | 实机 0.6.1 | `camp-food-05/initial/camp-work-world.png` | 面粉送达反馈。 |
 | `camp-receipt.webp` | 实机 0.6.1 | `camp-food-05/initial/camp-work-completed.png` | 面粉搬运回执。 |
 | `camp-panel.webp` | 实机 0.6.2 | `pixel-ui-04/initial/ui-world-camp.png` | 木作营地事务面板。 |

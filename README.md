@@ -2,32 +2,58 @@
   <img src="docs/readme/campMark.svg" width="51" align="absmiddle" alt=""> Mosslume
 </h1>
 
-<p align="center">AI 伙伴生存建造游戏。探索海岛、搭建营地，和伙伴一起制作补给。</p>
+<p align="center">AI 伙伴生存建造游戏。砍树、采石，在天黑前和伙伴盖好第一间木屋。</p>
 
 <p align="center">
-  <a href="https://bailu-04.github.io/#case-mosslume"><img src="docs/readme/tryCase.svg" alt="安排伙伴做面包，打开作品集交互演示" width="134"></a>&nbsp;
+  <a href="https://bailu-04.github.io/#case-mosslume"><img src="docs/readme/tryCase.svg" alt="和伙伴一起建房，打开作品集交互演示" width="134"></a>&nbsp;
   <a href="#看看这个世界"><img src="docs/readme/openProject.svg" alt="实机画面" width="110"></a>
 </p>
 
-<p align="center"><a href="#营地分工">营地分工</a> · <a href="#看看这个世界">实机画面</a> · <a href="docs/camp/README.md">验证记录</a> · <a href="docs/DEVELOPMENT.md">运行与来源</a></p>
+<p align="center"><a href="#共同建房">共同建房</a> · <a href="#看看这个世界">实机画面</a> · <a href="docs/cottage/README.md">验证记录</a> · <a href="docs/DEVELOPMENT.md">运行与来源</a></p>
 
-## 伙伴送来了面包，怎么知道是新做的？
+## 说好一起建个家，伙伴会动手吗？
 
-<a href="https://bailu-04.github.io/#case-mosslume"><img align="right" width="36%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/7bd3be6be1cdc8a5382a46e6f3f190a724fa9f3b/assets/demos/mosslume.gif" alt="营地事务网页演示。安排伙伴制作面包，交谈后继续工作，交接给助手，最后读档核对库存。"></a>
+<a href="https://bailu-04.github.io/#case-mosslume"><img align="right" width="36%" src="https://raw.githubusercontent.com/BAILU-04/BAILU-04/34043a4005b818dade879256e0af0bec4dad4923/assets/demos/mosslume.gif" alt="海岛网页试玩。玩家挥斧砍树、用镐采石，木匠搬来建材逐步搭起木屋。天黑后，玩家推门进屋。"></a>
 
 <sub><strong>柴佳丽</strong>　/　产品负责人</sub>
 
-**玩家的顾虑**　箱子里留着明天出门的 7 份面包。今晚请伙伴再做 6 份，如果伙伴直接拿了现货，晚餐照样有着落，明天的干粮却只剩 1 份。
+**玩家的顾虑**　快天黑了，伙伴答应一起盖房。现在能放心去找食物吗？玩家得知道谁去取料、房子盖到了哪一步，以及临时叫停后还能不能接着盖。
 
-**我的取舍**　我负责首版规划、交互反馈与验收。我把「搬运到箱子」和「制作并交付」分开，让玩家明确要用现货还是做一批新的。伙伴可以提出工作申请，游戏核对配方、材料和权限，再分别记录制作量与送达量。
+**我的取舍**　我把首版的合作目标定为一间标准木屋。玩家决定何时开工，伙伴取料、走到现场，逐块铺地板。游戏每放好一件东西才记一步进度。中途停工，已经铺好的地板留在原地。
 
-**实机验证**　来源箱的面粉从 80 份减到 68 份。主工<strong>新做了 6 份面包，助手送达 6 份</strong>。玩家中途找伙伴交谈，谈完后伙伴接着完成了原任务。
+**实机验证**　在预置建材的测试世界里，伙伴暂停后继续，完成了 **65 次放置**。游戏只记下了一次“我们一起建了家”。
 
-**[安排伙伴做面包 →](https://bailu-04.github.io/#case-mosslume)**
+**[和伙伴一起建房 →](https://bailu-04.github.io/#case-mosslume)**
 
 <br clear="all">
 
-## 营地分工
+## 共同建房
+
+| 清出空地 | 交给木匠 | 推门进屋 |
+| --- | --- | --- |
+| 点树和岩石，角色走过去挥斧、换镐。 | 点右侧木箱。等木匠铺好几块地板，试试暂停再继续。 | 装好门，等窗灯亮起来。点木门进屋，看看木床放在哪儿。 |
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/media/house-site.webp"><img src="docs/media/house-site.webp" width="100%" alt="原型施工现场，伙伴正在铺木地板"></a>
+      <strong>开工时，先看现场</strong><br>
+      <sub>0.6.0 实机。对照施工计划，看伙伴走到工地后铺出的第一段地板。</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/media/house-home.webp"><img src="docs/media/house-home.webp" width="100%" alt="同一测试世界里完成的木屋"></a>
+      <strong>完工后，对照蓝图</strong><br>
+      <sub>0.6.0 实机。42 块木地板、1 张橡木床、21 面木墙和 1 扇木门都已放好。</sub>
+    </td>
+  </tr>
+</table>
+
+动图录自[网页试玩](https://bailu-04.github.io/#case-mosslume)。演示使用项目角色和场景素材，预置建材、简化进屋操作，并加快了施工。选择「自己玩」从头操作，也可以直接点场景接手。[施工计划与验证记录](docs/cottage/README.md)
+
+<details>
+<summary><strong>另一个玩法 · 让伙伴准备晚餐</strong></summary>
+
+在试玩下方点「面包派工」。箱子里已经有 7 份面包，如果希望全部留作明天的干粮，应该搬 6 份去餐桌，还是让伙伴再做一批？
 
 <p align="center">
   <a href="docs/media/camp-world.webp"><img src="docs/media/camp-world.webp" width="100%" alt="营地实机。伙伴在送达 20 份面粉后向玩家报告。"></a><br>
@@ -43,7 +69,7 @@
 
 **怎么验证**　先按默认选项搬一次，再点「改试制作」回到相同的起点。安排制作后，试着在交接前找伙伴交谈。结束交谈，交给助手，送达后再点「读档核对」。
 
-<sub>动图录自作品集的网页练习。制作数据来自本地 0.6.1 实机验证，搬运面包是网页对照。练习不调用在线模型，也不读写玩家存档。[查看验证记录与限制](docs/camp/README.md)</sub>
+<sub>制作数据来自本地 0.6.1 实机验证，搬运面包是网页对照。练习不调用在线模型，也不读写玩家存档。[查看验证记录与限制](docs/camp/README.md)</sub>
 
 <table>
   <tr>
@@ -59,6 +85,8 @@
     </td>
   </tr>
 </table>
+
+</details>
 
 ## 看看这个世界
 
